@@ -83,7 +83,7 @@ SMS-SPAM-CLASSIFIER/
 
 ## Live Demo
 
-[Click Here]()
+[Click Here](https://sms-spam-classifier-uc7jz6uevqfvy3kv7ygappp.streamlit.app/)
 
 ## Author
 
